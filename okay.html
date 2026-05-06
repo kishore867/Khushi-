@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khushi 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+font-size:16px;
+-webkit-text-size-adjust:100%;
+}
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background: radial-gradient(circle at top,#2b0a3d,#12071d,#0b0614);
+font-family:'Quicksand',sans-serif;
+opacity:0;
+transition:opacity 0.6s ease;
+}
+
+body.loaded{opacity:1;}
+
+/* CARD */
+.card{
+background:rgba(255,255,255,0.07);
+border:1px solid rgba(255,105,180,0.2);
+backdrop-filter:blur(8px);
+padding:30px;
+border-radius:25px;
+text-align:center;
+color:#fff;
+width:300px;
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:34px;
+color:#ffb6d5;
+margin:0;
+}
+
+.msg{
+margin-top:10px;
+font-size:16px;
+color:#ffd1dc;
+line-height:1.6;
+font-family:'Dancing Script',cursive;
+}
+
+.btn{
+margin:10px;
+padding:10px 18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:15px;
+font-family:'Dancing Script',cursive;
+}
+
+.yes{
+background:linear-gradient(45deg,#ff4d88,#ff85a2);
+color:white;
+}
+
+.no{
+background:transparent;
+color:#ffb6d5;
+border:1px solid #ff85a2;
+}
+
+#result{
+margin-top:12px;
+font-size:15px;
+color:#ffc1d6;
+min-height:20px;
+}
+
+/* FULL SCREEN */
+.fullscreen{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+display:none;
+z-index:9999;
+}
+
+.fullscreen img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+}
+
+/* TOP TEXT */
+.top-text{
+position:absolute;
+top:20px;
+left:20px;
+font-family:'Dancing Script',cursive;
+font-size:22px;
+color:#ffd1dc;
+}
+
+/* 🔼 MOVED UP + SMALL FONT */
+.full-msg{
+position:absolute;
+bottom:150px;   /* moved up */
+left:50%;
+transform:translateX(-50%);
+text-align:center;
+color:#ffd1dc;
+font-family:'Great Vibes',cursive;
+font-size:18px;   /* smaller font */
+padding:10px 20px;
+}
+
+/* 🔼 MOVED UP END BUTTON */
+.end-btn{
+position:absolute;
+bottom:120px;   /* moved up */
+left:20px;
+padding:10px 18px;
+border:none;
+border-radius:20px;
+background:linear-gradient(135deg,#ff4fa3,#8e6cff);
+color:white;
+font-family:'Dancing Script',cursive;
+font-size:18px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Khushi 💖</h1>
+
+<div class="msg">I love you 🥺💗</div>
+
+<button class="btn yes" onclick="loveYes()">I love you too 💕</button>
+<button class="btn no" onclick="loveNo()">I can't 😔</button>
+
+<div id="result"></div>
+
+</div>
+
+<!-- FULL SCREEN IMAGE -->
+<div class="fullscreen" id="fullPage">
+
+<img src="image.jpg">
+
+<div class="overlay"></div>
+
+<div class="top-text">
+My love, you light up my heart 💖
+</div>
+
+<div class="full-msg">
+You are my peace, my smile, my everything 🌸
+</div>
+
+<button class="end-btn" onclick="endPage()">The end 💞</button>
+
+</div>
+
+<script>
+
+window.addEventListener("load",()=>{
+document.body.classList.add("loaded");
+});
+
+function loveYes(){
+document.getElementById("fullPage").style.display="block";
+}
+
+function loveNo(){
+document.getElementById("result").innerText="It's okay… 💔🥺";
+}
+
+function endPage(){
+window.location.href="about:blank";
+}
+
+</script>
+
+</body>
+</html>
